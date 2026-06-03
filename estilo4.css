@@ -1,0 +1,149 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  overflow-x: hidden; /* Evita scroll horizontal */
+
+  background-image: url("r1.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    background-color: #7e2020;
+    font-family: Arial, sans-serif;
+}
+
+/* Menú lateral oculto por defecto */
+.sidenav {
+  height: 100%;
+  width: 0; /* Oculto inicialmente */
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: #111;
+  overflow-x: hidden;
+  padding-top: 60px;
+  transition: 0.5s; /* Animación suave */
+  z-index: 1000;
+}
+
+/* Enlaces del menú */
+.sidenav a {
+  padding: 8px 32px;
+  text-decoration: none;
+  font-size: 20px;
+  color: #818181;
+  display: block;
+  transition: 0.3s;
+}
+
+.sidenav a:hover {
+  color: #f1f1f1;
+}
+
+/* Botón de cierre */
+.sidenav .closebtn {
+  position: absolute;
+  top: 0;
+  right: 20px;
+  font-size: 36px;
+  color: white;
+}
+
+/* Contenido principal */
+#main {
+  transition: margin-left 0.5s;
+  padding: 20px;
+}
+
+/* Botón hamburguesa */
+.openbtn {
+  font-size: 20px;
+  cursor: pointer;
+  background-color: #111;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+}
+
+.openbtn:hover {
+  background-color: #444;
+}
+
+.logo-menu{
+    text-align: center;
+    margin-bottom: 20px;
+    margin-top: 10px;
+}
+.logo-menu img{
+    width: 160px;
+    height: auto;
+}
+/* Contenedor del reporte */
+.libros-destacados{
+    background-color: rgba(255,255,255,0.95);
+    margin: 30px;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.3);
+}
+
+/* Título */
+.libros-destacados h2{
+    text-align: center;
+    color: #7e2020;
+    margin-bottom: 20px;
+}
+
+/* Tabla */
+.table{
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Encabezados */
+.table thead{
+    background-color: #7e2020;
+    color: white;
+}
+
+/* Filas */
+.table tbody tr:hover{
+    background-color: #f5f5f5;
+}
+
+/* Botón devolver */
+.btn-devolver{
+    background-color: #198754;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.btn-devolver:hover{
+    background-color: #146c43;
+}
+
+/* Estado devuelto */
+.estado-devuelto{
+    color: green;
+    font-weight: bold;
+}
+
+/* Estado prestado */
+.estado-prestado{
+    color: #dc3545;
+    font-weight: bold;
+}
+
+
+
+
+
+.activo{
+    background-color: #7e2020;
+    color: white !important;
+    border-left: 4px solid gold;
+}

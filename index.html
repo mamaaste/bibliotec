@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menú Lateral</title>
+<link rel="stylesheet" href="estilo.css">
+
+</head>
+<body>
+
+<!-- Menú lateral -->
+<div id="mySidenav" class="sidenav">
+
+  <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">×</a>
+
+  <div class="logo-menu">
+      <img src="logo.png" alt="Logo Biblioteca">
+  </div>
+
+    <a href="index.html" class="activo">Inicio</a>
+    <a href="registroLB.html">Libros</a>
+    <a href="buscar.html">buscar</a>
+    <a href="inventario.html">Inventario</a>
+    <a href="reportes.html">Reportes</a>
+
+  
+</div>
+
+<!-- Contenido principal -->
+<div id="main">
+  <button class="openbtn" onclick="openNav()">☰ Abrir Menú</button>
+  <h1 class="bienvenida">
+    Biblioteca Histórica de Guatemala
+</h1>
+
+<p class="descripcion">
+    Un espacio dedicado al conocimiento, la historia y la cultura guatemalteca.
+</p>
+<section class="libros-destacados">
+    <h2>Libros más solicitados</h2>
+    <p class="subtitulo">Selección especial de los títulos más consultados por nuestros lectores.</p>
+
+    <div class="contenedor-libros">
+
+        <div class="contenedor-libros" id="librosInicio"></div>
+
+    </div>
+</section>
+  
+</div>
+
+<script src="script1.js"></script>
+
+</body>
+</html>
